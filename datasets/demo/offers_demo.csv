@@ -1,0 +1,18 @@
+title,description,sku,category,discount_type,discount_value,min_quantity,start_date,end_date,is_active,data_source
+Fresh Morning Dairy Deal,Save Rs. 4 on Amul Pasteurised Butter 100g,DAI-005,,flat,4.00,1,2026-11-22 19:49:27,2026-12-22 19:49:27,true,demo
+Whole Wheat Bread Offer,10% off Britannia Whole Wheat Bread,DAI-009,,percentage,10.00,1,2026-11-25 19:49:27,2026-12-17 19:49:27,true,demo
+Ponni Rice Family Saver,Flat Rs. 25 off 5kg Ponni Boiled Rice,GRN-001,,flat,25.00,1,2026-11-20 19:49:27,2026-12-20 19:49:27,true,demo
+Basmati Festival Offer,12% off India Gate Classic Basmati 1kg,GRN-003,,percentage,12.00,1,2026-11-27 19:49:27,2026-12-27 19:49:27,true,demo
+Toor Dal Essential Deal,Save Rs. 15 on Tata Sampann Toor Dal,GRN-007,,flat,15.00,1,2026-11-24 19:49:27,2026-12-16 19:49:27,true,demo
+Sunflower Oil Saver,8% off Gold Winner Sunflower Oil 1L,OIL-001,,percentage,8.00,1,2026-11-26 19:49:27,2026-12-22 19:49:27,true,demo
+Tea Time Special,10% off 3 Roses Dust Tea 250g,BEV-001,,percentage,10.00,1,2026-11-23 19:49:27,2026-12-23 19:49:27,true,demo
+Instant Coffee Promo,Flat Rs. 20 off Bru Instant Coffee 100g,BEV-003,,flat,20.00,1,2026-11-28 19:49:27,2026-12-18 19:49:27,true,demo
+Biscuit & Snack Festival,"10% off all Snacks, Biscuits & Noodles",,"Snacks, Biscuits & Noodles",percentage,10.00,1,2026-11-27 19:49:27,2026-12-16 19:49:27,true,demo
+Sparkling Home Combo,15% off Surf Excel Easy Wash 1kg,HHC-001,,percentage,15.00,1,2026-11-25 19:49:27,2026-12-14 19:49:27,true,demo
+Dishcare Discount,Flat Rs. 12 off Vim Lemon Dishwash Gel,HHC-004,,flat,12.00,1,2026-11-29 19:49:27,2026-12-20 19:49:27,true,demo
+Healthy Breakfast Week,10% off Quaker Rolled Oats 1kg,BRK-002,,percentage,10.00,1,2026-11-27 19:49:27,2026-12-22 19:49:27,true,demo
+Sweet Jam Treat,Flat Rs. 18 off Kissan Mixed Fruit Jam 500g,BRK-003,,flat,18.00,1,2026-11-26 19:49:27,2026-12-17 19:49:27,true,demo
+Near-Expiry Fresh Clearance,20% clearance off Hatsun Fresh Curd,DAI-007,,percentage,20.00,1,2026-11-30 19:49:27,2026-12-08 19:49:27,true,demo
+Last Month Diwali Grains Offer,15% off Sona Masoori Rice (Expired),GRN-005,,percentage,15.00,1,2026-10-23 19:49:27,2026-11-22 19:49:27,true,demo
+Previous Weekend Produce Deal,Rs. 10 off Shimla Apples (Expired),FRV-006,,flat,10.00,1,2026-11-07 19:49:27,2026-11-28 19:49:27,true,demo
+Expired Beverage Flash Sale,10% off Tropicana Juice (Expired),BEV-008,,percentage,10.00,1,2026-11-02 19:49:27,2026-11-30 19:49:27,false,demo
